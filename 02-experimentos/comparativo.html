@@ -1,0 +1,91 @@
+ 
+<!-- 
+  Passo 2 - Experimento 3
+  Prompt 6: Comparativo lado a lado (DIVs x SPANs)
+  Demonstra blocos empilhados e textos em linha.
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Comparativo: DIV vs SPAN</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      padding: 0;
+    }
+
+    .section {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      margin: 40px;
+    }
+
+    .col {
+      width: 45%;
+      padding: 10px;
+      border: 2px dashed #aaa;
+    }
+
+    /* DIVs empilhadas */
+    .col-left div {
+      display: block;
+      background-color: #ffcc80;
+      border: 2px solid #ef6c00;
+      margin: 10px 0;
+      padding: 10px;
+    }
+
+    /* SPANs em linha */
+    .col-right span {
+      display: inline;
+      background-color: #90caf9;
+      border: 2px solid #1565c0;
+      margin: 5px;
+      padding: 10px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    p.legend {
+      text-align: center;
+      font-style: italic;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Comparativo: DIV (Block) x SPAN (Inline)</h1>
+
+  <section class="section">
+    <!-- Coluna de DIVs -->
+    <div class="col col-left">
+      <h2>DIVs Empilhadas</h2>
+      <div>DIV 1</div>
+      <div>DIV 2</div>
+      <div>DIV 3</div>
+    </div>
+
+    <!-- Coluna de SPANs -->
+    <div class="col col-right">
+      <h2>SPANs em Linha</h2>
+      <span>SPAN 1</span>
+      <span>SPAN 2</span>
+      <span>SPAN 3</span>
+      <span>SPAN 4</span>
+    </div>
+  </section>
+
+  <p class="legend">
+    💡 As <b>DIVs</b> ocupam toda a largura e se empilham (comportamento block-level).  
+    Já os <b>SPANs</b> ficam na mesma linha, até o espaço acabar (inline-level).
+  </p>
+</body>
+</html>

@@ -1,0 +1,67 @@
+ 
+<!-- 
+  Passo 3 - Parte 1: Código com Bugs
+  Contém 4 problemas sobre display/width/height/margem em elementos inline e block.
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Código com Bugs — DIV x SPAN</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    /* 1º ERRO: SPAN é inline, mas tentamos definir width/height (não tem efeito) */
+    span.box {
+      display: inline; 
+      width: 200px;   /* BUG: inline não respeita width/height */
+      height: 80px;   /* BUG */
+      background-color: #ff8a80;
+      border: 2px solid #d32f2f;
+      margin-top: 20px; /* BUG: margin-top ignorada em inline */
+    }
+
+    /* 2º ERRO: DIV com display inline perde o comportamento de bloco */
+    div.card {
+      display: inline; /* BUG: deveria ser block */
+      width: 300px;
+      height: 120px;
+      background-color: #81d4fa;
+      border: 2px solid #0288d1;
+      margin: 10px;
+    }
+
+    /* 3º ERRO: seletor errado (.container1 usado, mas HTML tem .container) */
+    .container1 {
+      border: 2px dashed red; /* BUG: nunca aplicado */
+      padding: 10px;
+    }
+
+    /* 4º ERRO: padding zerado, visual bagunçado */
+    .text-block {
+      background-color: #c8e6c9;
+      border: 2px solid #2e7d32;
+      padding: 0; /* BUG: muito colado */
+      margin: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Exemplo com Bugs</h1>
+
+  <div class="container">
+    <div class="card">DIV 1 (deveria ser bloco)</div>
+    <div class="card">DIV 2 (deveria ser bloco)</div>
+    <span class="box">SPAN Bugado</span>
+    <div class="text-block">Texto colado na borda (padding faltando)</div>
+  </div>
+
+  <p>💡 Sua tarefa: identificar os erros de display, margens e tamanhos e corrigi-los.</p>
+</body>
+</html>

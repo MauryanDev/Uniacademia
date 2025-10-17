@@ -1,0 +1,73 @@
+ 
+<!-- 
+  Passo 3 - Parte 2: Código Corrigido
+  Correção dos 4 problemas de display, width, height e margin.
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Código Corrigido — DIV x SPAN</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    /* ✅ Correção 1: SPAN precisa ser block ou inline-block para aceitar width/height */
+    span.box {
+      display: inline-block; 
+      width: 200px;
+      height: 80px;
+      background-color: #ffccbc;
+      border: 2px solid #d84315;
+      margin-top: 20px; /* agora funciona */
+      line-height: 80px;
+    }
+
+    /* ✅ Correção 2: DIV deve permanecer block */
+    div.card {
+      display: block;
+      width: 300px;
+      height: 120px;
+      background-color: #b3e5fc;
+      border: 2px solid #0288d1;
+      margin: 10px auto;
+      line-height: 120px;
+    }
+
+    /* ✅ Correção 3: seletor corrigido (.container) */
+    .container {
+      border: 2px dashed red;
+      padding: 10px;
+      width: 80%;
+      margin: 20px auto;
+    }
+
+    /* ✅ Correção 4: adicionando padding adequado para legibilidade */
+    .text-block {
+      background-color: #c8e6c9;
+      border: 2px solid #2e7d32;
+      padding: 15px;
+      margin: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Exemplo Corrigido</h1>
+
+  <div class="container">
+    <div class="card">DIV 1 (agora é bloco)</div>
+    <div class="card">DIV 2 (agora é bloco)</div>
+    <span class="box">SPAN Corrigido</span>
+    <div class="text-block">Agora com padding visível e espaçamento ideal!</div>
+  </div>
+
+  <p>✅ Erros corrigidos: 
+    display incorreto em SPAN/DIV, seletor ausente, padding faltando e margin ineficaz.
+  </p>
+</body>
+</html>
